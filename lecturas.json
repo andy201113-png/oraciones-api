@@ -1,6 +1,130 @@
 {
   "lecturas": [
     {
+  "fecha": "2026-12-23",
+  "liturgia": "Miércoles de la cuarta semana de Adviento (Feria Mayor de Adviento)",
+  "primera_lectura": {
+    "referencia": "Malaquías 3, 1-4. 23-24",
+    "texto": "Esto dice el Señor Dios: “He aquí que yo envío a mi mensajero para que prepare el camino ante mí. De pronto llegará a su templo el Señor a quien ustedes buscan...”"
+  },
+  "salmo": {
+    "referencia": "Salmo 24, 4bc-5ab. 8-9. 10 y 14",
+    "texto": "R/. Levanten la cabeza, porque se acerca su liberación.\n\nDescúbrenos, Señor, tus caminos, guíanos con la verdad de tu doctrina..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 1, 57-66",
+    "texto": "Por aquellos días, le llegó a Isabel la hora de dar a luz y tuvo un hijo. Cuando sus vecinos y parientes se enteraron de que el Señor le había manifestado tan grande misericordia, se regocijaron con ella..."
+  },
+  "reflexion": {
+    "titulo": "Juan: La gracia de Dios abre nuestros labios a la alabanza",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nA un paso de la Nochebuena, la Palabra de Dios nos presenta hoy el nacimiento de Juan el Bautista, el precursor anunciado por el profeta Malaquías para preparar los caminos del Señor. Su llegada al mundo está rodeada de asombro y de alegría, porque en este niño comienza a manifestarse la misericordia fiel de Dios hacia su pueblo.\n\nLlama especialmente la atención el momento de ponerle nombre. Frente a la costumbre familiar de llamarlo Zacarías, Isabel y su esposo obedecen el mandato del ángel y confirman que se llamará Juan, que significa «Dios ha hecho gracia». Al escribir ese nombre en la tablilla, la fe de Zacarías queda plenamente restaurada: se le suelta la lengua y sus primeras palabras no son de queja por el tiempo que estuvo mudo, sino de bendición y alabanza a Dios.\n\nTambién nosotros, en estos últimos días de Adviento, estamos invitados a dejar que la gracia de Cristo sane nuestras dudas y nos devuelva la capacidad de bendecir. Cuando ponemos a Dios por encima de nuestras propias costumbres y seguridades, nuestra vida entera se convierte en un testimonio vivo que despierta en los demás la pregunta llena de esperanza: «¿Qué será de este niño?».\n\nQue san Juan Bautista nos ayude a preparar un corazón humilde y agradecido para recibir al Salvador que ya está a las puertas. Amén."
+  }
+},
+    {
+  "fecha": "2026-12-22",
+  "liturgia": "Martes de la cuarta semana de Adviento (Feria Mayor de Adviento)",
+  "primera_lectura": {
+    "referencia": "1 Samuel 1, 24-28",
+    "texto": "En aquellos días, Ana llevó al niño Samuel a la casa del Señor en Siló, junto con un novillo de tres años, un costal de harina y un odre de vino..."
+  },
+  "salmo": {
+    "referencia": "1 Samuel 2, 1. 4-5. 6-7. 8abcd",
+    "texto": "R/. Mi corazón se alegra en el Señor, mi salvador.\n\nMi corazón se alegra en el Señor, en Dios me siento fuerte y orgulloso..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 1, 46-56",
+    "texto": "En aquel tiempo, María dijo: “Mi alma glorifica al Señor y mi espíritu se llena de júbilo en Dios, mi salvador, porque puso sus ojos en la humildad de su esclava...”"
+  },
+  "reflexion": {
+    "titulo": "El Magníficat: La alegría de los humildes en Dios",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nA solo tres días de celebrar el nacimiento del Salvador, la liturgia pone en nuestros labios dos cánticos de profunda gratitud y alabanza: el himno de Ana en el Antiguo Testamento y el Magníficat de la Virgen María en el Evangelio. Ambas mujeres experimentan en carne propia la fidelidad de un Dios que escucha el clamor de los sencillos y transforma la pequeñez en fuente de bendición.\n\nAna entrega en el templo de Siló al hijo que tanto había suplicado al Señor, reconociendo que todo don proviene de Él y a Él pertenece. De manera aún más plena, María entona su canto de júbilo en casa de Isabel al contemplar las maravillas que el Todopoderoso realiza en su vida. Ella no se atribuye méritos propios, sino que proclama la grandeza de un Dios que mira la humildad de su esclava.\n\nEl Magníficat nos revela el estilo con el que Dios actúa en la historia: dispersa a los soberbios, derriba del trono a los poderosos y enaltece a los humildes; colma de bienes a los hambrientos y socorre a su pueblo fiel. En vísperas de la Navidad, este cántico nos invita a revisar nuestro corazón para despojarnos de toda autosuficiencia y abrir espacio a la gracia.\n\nQue la Virgen María nos enseñe a reconocer cada día las obras grandes que Dios hace en nuestra historia personal y familiar, para que nuestra vida entera sea un canto constante de acción de gracias. Amén."
+  }
+},
+    {
+  "fecha": "2026-12-21",
+  "liturgia": "Lunes de la cuarta semana de Adviento (Feria Mayor de Adviento)",
+  "primera_lectura": {
+    "referencia": "Cantar de los Cantares 2, 8-14 (o Sofonías 3, 14-18)",
+    "texto": "Escuchen la voz de mi amado. Ya viene saltando por los montes, brincando por las colinas..."
+  },
+  "salmo": {
+    "referencia": "Salmo 32, 2-3. 11-12. 20-21",
+    "texto": "R/. Alaben al Señor con el arpa; cántenle un cántico nuevo.\n\nDen gracias al Señor al son del arpa, toquen en su honor el salterio de diez cuerdas..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 1, 39-45",
+    "texto": "En aquellos días, María se encaminó presurosa a un pueblo de las montañas de Judea, y entrando en la casa de Zacarías, saludó a Isabel..."
+  },
+  "reflexion": {
+    "titulo": "La alegría del encuentro: María lleva a Jesús al mundo",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nA muy pocos días de la Navidad, la liturgia de hoy nos sumerge en un clima de profunda alegría y esperanza. En el pasaje del Cantar de los Cantares escuchamos el anuncio de la llegada del Amado que viene saltando por los montes, superando cualquier obstáculo para encontrarse con su pueblo. Esa imagen poética encuentra su cumplimiento pleno en el Evangelio de la Visitación: apenas recibe el anuncio del ángel, la Virgen María se pone en camino con prontitud hacia la montaña de Judea.\n\nMaría no se queda encerrada contemplando el privilegio recibido. Al llevar en su seno al Hijo de Dios, se convierte en la primera misionera, en el arca viva de la Alianza que lleva la presencia del Salvador a quien la necesita. Su prisa no es nerviosismo ni agitación, sino la diligencia propia de la caridad: sabe que su prima Isabel, ya anciana, espera un hijo y acude a servirla con humildad y amor.\n\nEl encuentro entre estas dos mujeres es una explosión de gozo espiritual. Al escuchar el saludo de María, el niño salta de alegría en el vientre de Isabel, y ella, llena del Espíritu Santo, proclama bendita a María por haber creído en el cumplimiento de las palabras del Señor. La fe de María es la fuente de su dicha: creer en Dios abre siempre la puerta a las maravillas de su gracia.\n\nEl salmo de hoy nos invita a unirnos a este júbilo: «Alaben al Señor con el arpa; cántenle un cántico nuevo». Cuando dejamos que Cristo habite en nosotros, nuestra vida entera se transforma en motivo de alabanza y en instrumento de consuelo para los demás.\n\nQue la Virgen María nos enseñe en estos días previos al nacimiento de Jesús a salir de nosotros mismos para llevar su paz, su servicio y su alegría a nuestros hogares y a quienes nos rodean. Amén."
+  }
+},
+    {
+  "fecha": "2026-12-20",
+  "liturgia": "Cuarto Domingo de Adviento (Ciclo B)",
+  "primera_lectura": {
+    "referencia": "2 Samuel 7, 1-5. 8b-12. 14a. 16",
+    "texto": "Tan pronto como el rey David se instaló en su palacio y el Señor le concedió la paz con todos los enemigos que lo rodeaban, el rey dijo al profeta Natán: “Mira, yo vivo en una casa de cedro, mientras el arca de Dios está en una tienda de campaña”..."
+  },
+  "salmo": {
+    "referencia": "Salmo 88, 2-3. 4-5. 27 y 29",
+    "texto": "R/. Proclamaré sin cesar la misericordia del Señor.\n\nProclamaré sin cesar la misericordia del Señor y daré a conocer que su fidelidad es eterna..."
+  },
+  "segunda_lectura": {
+    "referencia": "Romanos 16, 25-27",
+    "texto": "Hermanos: A aquel que puede darles fuerzas según el Evangelio que yo anuncio y la predicación de Jesucristo, conforme a la revelación del misterio mantenido en secreto durante siglos eternos..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 1, 26-38",
+    "texto": "En aquel tiempo, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea, llamada Nazaret, a una virgen desposada con un varón de la estirpe de David, llamado José. La virgen se llamaba María..."
+  },
+  "reflexion": {
+    "titulo": "El «Hágase» de María: La morada definitiva de Dios",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nEn este Cuarto Domingo de Adviento, ya en el umbral de la Navidad, la liturgia nos invita a contemplar el cumplimiento de las promesas de Dios a través del diálogo entre el ángel Gabriel y la Virgen María. Mientras el rey David desea construirle un templo de cedro al Señor, Dios mismo toma la iniciativa y le anuncia que será Él quien edifique una casa eterna, una dinastía cuyo reino no tendrá fin.\n\nEsa promesa alcanza su plenitud en Nazaret. Dios no elige un palacio fastuoso ni una capital poderosa, sino el corazón humilde y disponible de una joven sencilla. Al saludarla como «llena de gracia», el ángel revela que María ha sido preparada por el amor divino para ser el verdadero santuario donde el Hijo del Altísimo tomará carne humana.\n\nAnte un anuncio que supera toda lógica humana, María no se cierra en la duda ni en el temor. Pregunta con sencillez cómo se realizará el plan de Dios y, al escuchar que nada hay imposible para Él, pronuncia su respuesta generosa: «He aquí la esclava del Señor; hágase en mí según tu palabra». Con ese sí libre y confiado, María abre las puertas de la historia al Salvador del mundo.\n\nComo nos recuerda san Pablo en la segunda lectura, el misterio oculto durante siglos se ha manifestado para llevar a todos los pueblos a la obediencia de la fe. También hoy el Señor quiere hacer de nuestra vida y de nuestros hogares su morada. No nos pide grandes obras materiales, sino un corazón abierto, humilde y dispuesto a confiar en su Palabra.\n\nQue la Virgen María nos enseñe en estos últimos días de preparación a acoger a Jesús con fe viva y disponibilidad total, para que su paz y su misericordia reinen siempre entre nosotros. Amén."
+  }
+},
+    {
+  "fecha": "2026-12-19",
+  "liturgia": "Sábado de la tercera semana de Adviento",
+  "primera_lectura": {
+    "referencia": "Jueces 13, 2-7. 24-25",
+    "texto": "En aquellos días, había en Sorá un hombre de la tribu de Dan, llamado Manoa. Su mujer era estéril y no había tenido hijos. A esa mujer se le apareció un ángel del Señor y le dijo: “Eres estéril y no has tenido hijos; pero de hoy en adelante, no bebas vino..."
+  },
+  "salmo": {
+    "referencia": "Salmo 70, 3-4a. 5-6ab. 16-17",
+    "texto": "R/. Que mi boca, Señor, no deje de alabarte.\n\nSeñor, sé para mí un refugio, ciudad fortificada en que me salves..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 1, 5-25",
+    "texto": "En los días de Herodes, rey de Judea, había un sacerdote de nombre Zacarías, del turno de Abías, casado con una descendiente de Aarón, cuyo nombre era Isabel..."
+  },
+  "reflexion": {
+    "titulo": "De la esterilidad a la fecundidad de la gracia",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nA pocos días de celebrar el nacimiento del Salvador, la Palabra de Dios nos invita a contemplar cómo el Señor transforma lo que parece estéril e imposible en fuente de vida y salvación. Tanto en la primera lectura como en el Evangelio encontramos dos parejas marcadas por el dolor de no tener hijos: Manoa y su esposa en el libro de los Jueces, y los ancianos Zacarías e Isabel en el relato de san Lucas.\n\nEn el Antiguo Testamento, la esterilidad solía vivirse como una profunda tristeza e incluso como un signo de desamparo. Sin embargo, Dios elige precisamente esa fragilidad humana para manifestar su poder creador. De la mujer de Manoa nacerá Sansón, consagrado a Dios desde el seno materno para iniciar la liberación de Israel. De Isabel y Zacarías, ya entrados en años, nacerá Juan el Bautista, el precursor que preparará los caminos del Señor.\n\nLlama la atención la actitud diferente ante el anuncio del ángel. Mientras la madre de Sansón acoge la promesa con sencillez y obediencia, Zacarías duda al mirar únicamente sus propias limitaciones humanas y su vejez. Por eso queda en silencio hasta que se cumpla la palabra de Dios. Ese silencio forzoso de Zacarías se convierte en un tiempo de purificación interior para aprender a escuchar, creer y alabar.\n\nEl salmo de hoy expresa la confianza de quien sabe que Dios nunca abandona a los suyos: «Que mi boca, Señor, no deje de alabarte». Incluso cuando sentimos que nuestra vida espiritual está seca, cansada o sin frutos, el Señor puede hacer brotar en nosotros una esperanza nueva si le abrimos el corazón con humildad.\n\nQue en este tramo final del Adviento sepamos acoger con fe las promesas de Dios, dejando atrás nuestras dudas para que Cristo nazca en nosotros y nos haga portadores de su alegría. Amén."
+  }
+},
+    {
+  "fecha": "2026-12-18",
+  "liturgia": "Viernes de la tercera semana de Adviento",
+  "primera_lectura": {
+    "referencia": "Jeremías 23, 5-8",
+    "texto": "“Miren: Viene un tiempo, dice el Señor, en que haré surgir un renuevo en el tronco de David: será un rey justo y prudente y hará que en la tierra se observen la ley y la justicia. En sus días será puesto a salvo Judá, Israel habitará confiadamente y a él lo llamarán con este nombre: 'El Señor es nuestra justicia'...”"
+  },
+  "salmo": {
+    "referencia": "Salmo 71, 2. 7-8. 12-13. 17",
+    "texto": "R/. Ven, Señor, rey de justicia y de paz.\n\nComunica, Señor, al rey tu juicio y tu justicia... R/."
+  },
+  "evangelio": {
+    "referencia": "Mateo 1, 18-24",
+    "texto": "Cristo vino al mundo de la siguiente manera: Estando María, su madre, desposada con José, y antes de que vivieran juntos, sucedió que ella, por obra del Espíritu Santo, estaba esperando un hijo..."
+  },
+  "reflexion": {
+    "titulo": "San José: La justicia hecha misericordia y obediencia",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nA una semana de la Navidad, la Palabra de Dios nos presenta hoy a una figura fundamental en la historia de la salvación: san José. Mientras el profeta Jeremías anuncia la llegada de un rey justo y prudente que traerá seguridad y paz a su pueblo, el Evangelio de san Mateo nos muestra cómo esa promesa divina comienza a hacerse realidad en la sencillez y el silencio de un hogar en Nazaret.\n\nJosé se encuentra ante una prueba sumamente difícil de comprender. María, su prometida, espera un hijo antes de vivir juntos. La Escritura lo define con una sola palabra que resume toda su santidad: era un hombre «justo». Para el mundo, la justicia suele reducirse a aplicar la ley con rigor; pero en el corazón de José, la verdadera justicia está unida a la misericordia. Al no querer exponer a María a la vergüenza pública, decide dejarla en secreto, prefiriendo protegerla antes que defender su propio honor.\n\nEs en medio de esa noche de incertidumbre y silencio donde Dios le habla en sueños. El ángel del Señor disipa sus temores y le revela su misión: recibir a María en su casa y ponerle por nombre Jesús al Niño, porque Él salvará a su pueblo de sus pecados. José no pide explicaciones ni pone condiciones; al despertar, simplemente obedece y acoge el misterio de Dios en su vida.\n\nEl salmo de hoy nos invita a suplicar: «Ven, Señor, rey de justicia y de paz». Jesús es el Emmanuel, el Dios-con-nosotros, que viene a librar al débil y al que no tiene amparo. Pero para entrar en nuestra historia, Dios sigue buscando corazones disponibles como el de José: personas capaces de escuchar su voz en el silencio de la oración, de actuar con misericordia hacia los demás y de confiar plenamente cuando los planes divinos superan nuestra comprensión.\n\nQue san José nos enseñe en estos últimos días de Adviento a recibir a Jesús y a María en nuestro hogar y en nuestro corazón, con fe firme, humildad y pronta obediencia. Amén."
+  }
+},
+    {
   "fecha": "2026-12-17",
   "liturgia": "Jueves de la tercera semana de Adviento",
   "primera_lectura": {
