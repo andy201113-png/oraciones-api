@@ -1,6 +1,115 @@
 {
   "lecturas": [
     {
+  "fecha": "2026-12-30",
+  "liturgia": "Sexto día de la Octava de Navidad",
+  "primera_lectura": {
+    "referencia": "1 Juan 2, 12-17",
+    "texto": "Les escribo a ustedes, hijitos, porque sus pecados les han sido perdonados por el nombre de Cristo. Les escribo a ustedes, padres, porque han conocido al que existe desde el principio... No amen al mundo ni lo que hay en el mundo..."
+  },
+  "salmo": {
+    "referencia": "Salmo 95, 7-8a. 8b-9. 10",
+    "texto": "R/. Alégrese el cielo y goce la tierra.\n\nFamilias de los pueblos, aclamen al Señor, aclamen la gloria y el poder del Señor..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 2, 36-40",
+    "texto": "En aquel tiempo, había una profetisa llamada Ana, hija de Fanuel, de la tribu de Aser. Era una mujer muy anciana; de joven había vivido siete años casada y llevaba viuda hasta los ochenta y cuatro. No se apartaba del templo..."
+  },
+  "reflexion": {
+    "titulo": "La profetisa Ana: Perseverar en la oración para anunciar la salvación",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nEn este sexto día de la Octava de Navidad, el Evangelio nos presenta a la profetisa Ana, una mujer anciana que, tras quedar viuda muy joven, consagró su vida entera a servir a Dios día y noche con oraciones y ayunos en el templo. Su figura es un testimonio luminoso de fidelidad silenciosa: a pesar del paso de los años y de la soledad, nunca perdió la esperanza de ver cumplido lo que el Señor había prometido.\n\nCuando María y José llevan al Niño Jesús al templo, Ana lo reconoce de inmediato. Su reacción es tan sencilla como contagiosa: da gracias a Dios y comienza a hablar del Niño a todos los que esperaban la liberación de Jerusalén. Quien cultiva una vida de oración constante desarrolla la sensibilidad espiritual necesaria para descubrir la presencia de Cristo allí donde otros solo ven lo ordinario.\n\nLa primera carta de san Juan nos invita hoy a cuidar nuestro corazón frente a lo pasajero: «El mundo pasa, junto con sus deseos; pero el que cumple la voluntad de Dios permanece para siempre». En estos últimos días del año, esta advertencia nos ayuda a hacer balance y a preguntarnos en qué estamos apoyando realmente nuestra seguridad y nuestra alegría.\n\nEl mismo Evangelio cierra diciéndonos que el Niño Jesús crecía y se fortalecía, lleno de sabiduría, y la gracia de Dios estaba con Él. Que, al ejemplo de la profetisa Ana, sepamos perseverar en la oración y en la esperanza para cerrar este año con un corazón agradecido y listo para anunciar a Cristo. Amén."
+  }
+}
+,
+    {
+  "fecha": "2026-12-29",
+  "liturgia": "Quinto día de la Octava de Navidad (Memoria libre de Santo Tomás Becket, obispo y mártir)",
+  "primera_lectura": {
+    "referencia": "1 Juan 2, 3-11",
+    "texto": "Hermanos: En esto sabemos que conocemos a Dios: en que cumplimos sus mandamientos. Quien dice que conoce a Dios y no cumple sus mandamientos es un mentiroso y la verdad no está en él..."
+  },
+  "salmo": {
+    "referencia": "Salmo 95, 1-2a. 2b-3. 5b-6",
+    "texto": "R/. Alégrese el cielo y goce la tierra.\n\nCanten al Señor un cántico nuevo, cante al Señor toda la tierra; canten al Señor y bendigan su nombre..."
+  },
+  "evangelio": {
+    "referencia": "Lucas 2, 22-35",
+    "texto": "Cuando llegó el día fijado por la ley de Moisés para la purificación, llevaron al niño a Jerusalén para presentarlo al Señor... Había entonces en Jerusalén un hombre llamado Simeón, hombre justo y piadoso, que esperaba el consuelo de Israel..."
+  },
+  "reflexion": {
+    "titulo": "Simeón: Ver la salvación y amar en la luz",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nEn este quinto día dentro de la Octava de Navidad, el Evangelio nos lleva al templo de Jerusalén. María y José, fieles a la ley, presentan al Niño Jesús ante el Señor y se encuentran con el anciano Simeón, un hombre que ha vivido con el corazón despierto, esperando la promesa de Dios. Al tomar a Jesús en sus brazos, Simeón pronuncia unas palabras llenas de paz: sus ojos han visto al Salvador, la luz que alumbra a las naciones.\n\nSin embargo, junto al júbilo del encuentro, Simeón anuncia también una verdad profunda: este Niño será signo de contradicción, y una espada atravesará el corazón de María. La luz de Navidad no es un adorno pasajero, sino una presencia que transforma, purifica y nos invita a tomar postura frente al amor de Dios.\n\nLa primera lectura, tomada de la primera carta de san Juan, nos da el criterio más claro para saber si de verdad hemos reconocido y acogido esa luz: «El que ama a su hermano permanece en la luz». No basta con celebrar exteriormente la Navidad o repetir palabras piadosas; conocer a Cristo se demuestra en el cumplimiento de sus mandamientos y en el amor concreto hacia quienes caminan a nuestro lado.\n\nQue, al igual que Simeón, sepamos reconocer la presencia de Jesús en lo cotidiano de nuestra vida y llevar su luz a los demás mediante el perdón, la sencillez y la caridad. Amén."
+  }
+}
+,
+    {
+  "fecha": "2026-12-28",
+  "liturgia": "Fiesta de los Santos Inocentes, mártires (Octava de Navidad)",
+  "primera_lectura": {
+    "referencia": "1 Juan 1, 5–2, 2",
+    "texto": "Hermanos: Este es el mensaje que hemos oído de Jesucristo y que les anunciamos: Dios es luz y en él no hay tinieblas. Si decimos que estamos en comunión con él, y vivimos en tinieblas, mentimos y no obramos conforme a la verdad..."
+  },
+  "salmo": {
+    "referencia": "Salmo 123, 2-3. 4-5. 7b-8",
+    "texto": "R/. Nuestra vida se escapó como un pájaro de la trampa de los cazadores.\n\nSi el Señor no hubiera estado de nuestra parte, cuando nos asaltaban los hombres, nos habrían tragado vivos..."
+  },
+  "evangelio": {
+    "referencia": "Mateo 2, 13-18",
+    "texto": "Después de que los magos se retiraron, el ángel del Señor se le apareció en sueños a José y le dijo: “Levántate, toma al niño y a su madre, huye a Egipto y quédate allá hasta que yo te avise, porque Herodes va a buscar al niño para matarlo...”"
+  },
+  "reflexion": {
+    "titulo": "Los Santos Inocentes: La luz de Cristo brilla en medio de la oscuridad",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nDentro de la Octava de Navidad, la Iglesia conmemora hoy a los Santos Inocentes, aquellos niños de Belén que dieron su vida por el Niño Jesús sin siquiera poder pronunciar su nombre. Esta fiesta nos recuerda con realismo que la venida del Salvador al mundo no ocurre en un escenario idealizado, sino en medio de la fragilidad humana y de la oposición de quienes temen perder su poder.\n\nEl contraste que presentan las lecturas es profundo. Por un lado, Herodes actúa movido por la ambición, el miedo y la violencia, sumiendo a las madres de Belén en el llanto. Por otro, la primera carta de san Juan nos proclama una verdad inquebrantable: «Dios es luz y en Él no hay tinieblas». Ninguna injusticia humana, por terrible que sea, tiene la última palabra frente al proyecto de salvación de Dios.\n\nAl honrar a estos pequeños mártires, nuestra mirada se vuelve también hacia todos los inocentes que hoy siguen sufriendo a causa de la violencia, el abandono, la pobreza o la indiferencia. El Evangelio nos llama a no acostumbrarnos al dolor de los más indefensos, sino a caminar en la luz, defendiendo siempre la vida y la dignidad de cada ser humano.\n\nQue la intercesión de los Santos Inocentes nos conceda un corazón sensible, protector y lleno de esperanza, capaz de llevar la luz y el consuelo de Cristo allí donde todavía existen sombras. Amén."
+  }
+}
+,
+    {
+  "fecha": "2026-12-27",
+  "liturgia": "Fiesta de la Sagrada Familia de Jesús, María y José (Octava de Navidad)",
+  "primera_lectura": {
+    "referencia": "Eclesiástico (Sirácide) 3, 2-6. 12-14",
+    "texto": "El Señor honra al padre en los hijos y afirma el derecho de la madre sobre ellos. El que honra a su padre expía sus pecados; el que respeta a su madre es como el que acumula tesoros. El que honra a su padre encontrará alegría en sus propios hijos y, cuando ore, será escuchado..."
+  },
+  "salmo": {
+    "referencia": "Salmo 127, 1-2. 3. 4-5",
+    "texto": "R/. Dichoso el que teme al Señor y sigue sus caminos.\n\nDichoso el que teme al Señor y sigue sus caminos: comerá del fruto de su trabajo, será dichoso, le irá bien..."
+  },
+  "segunda_lectura": {
+    "referencia": "Colosenses 3, 12-21",
+    "texto": "Hermanos: Como elegidos de Dios, santos y amados, revístanse de sentimientos de profunda compasión, de bondad, de humildad, de mansedumbre y de paciencia. Sopórtense mutuamente y perdónense cuando alguno tenga quejas contra otro..."
+  },
+  "evangelio": {
+    "referencia": "Mateo 2, 13-15. 19-23",
+    "texto": "Después de que los magos se retiraron, el ángel del Señor se le apareció en sueños a José y le dijo: “Levántate, toma al niño y a su madre, huye a Egipto y quédate allá hasta que yo te avise, porque Herodes va a buscar al niño para matarlo...”"
+  },
+  "reflexion": {
+    "titulo": "La Sagrada Familia: Refugio de fe, obediencia y amor en medio de la prueba",
+    "texto": "Queridos hermanos y hermanas en Cristo:\n\nEn este domingo dentro de la Octava de Navidad, la Iglesia nos invita a contemplar a la Sagrada Familia de Nazaret: Jesús, María y José. Al hacernos ver al Hijo de Dios nacido y crecido en el seno de una familia humana, la liturgia nos recuerda que el hogar es el primer santuario donde se aprende a amar, a servir y a escuchar la voz de Dios.\n\nEl Evangelio de hoy nos muestra a una familia que, lejos de vivir ajena a las dificultades, atraviesa la persecución y el destierro. Ante el peligro de Herodes, José no duda ni se queja: se levanta en la noche, toma al Niño y a su madre, y obedece con prontitud el plan de Dios. En la sencillez y firmeza de José, así como en la entrega silenciosa de María, encontramos el ejemplo de unos padres que protegen la vida y mantienen la esperanza incluso en tierra extraña.\n\nLas lecturas nos dan además claves muy concretas para nuestra propia vida familiar. El libro del Eclesiástico nos exhorta al respeto, la gratitud y el cuidado hacia los padres, especialmente en la ancianidad. Por su parte, san Pablo en su carta a los Colosenses nos propone el «uniforme» del hogar cristiano: compasión, bondad, humildad, mansedumbre, paciencia y, por encima de todo, el amor y el perdón mutuo.\n\nNo existe una familia perfecta sin desafíos, pero toda familia se vuelve sagrada cuando pone a Cristo en el centro y decide perdonarse y caminar junta cada día.\n\nQue Jesús, María y José bendigan hoy nuestros hogares, fortalezcan los lazos de unidad entre padres e hijos y nos ayuden a hacer de nuestras familias auténticas escuelas de fe y de paz. Amén."
+  }
+}
+,
+    {
+  "fecha": "2026-12-26",
+  "liturgia": "Fiesta de San Esteban, protomártir (Octava de Navidad)",
+  "primera_lectura": {
+    "referencia": "Hechos 6, 8-10; 7, 54-59",
+    "texto": "Puedes consultar el texto completo de la primera lectura de Hechos 6, 8-10; 7, 54-59 en las fuentes litúrgicas católicas correspondientes."
+  },
+  "salmo": {
+    "referencia": "Salmo 30, 3cd-4. 6 y 8ab. 16bc y 17",
+    "texto": "R/. En tus manos, Señor, encomiendo mi espíritu..."
+  },
+  "evangelio": {
+    "referencia": "Mateo 10, 17-22",
+    "texto": "Puedes consultar el texto completo del evangelio de Mateo 10, 17-22 en las fuentes litúrgicas católicas correspondientes."
+  },
+  "reflexion": {
+    "titulo": "San Esteban: Dar testimonio de Cristo con el corazón puesto en el cielo",
+    "texto": "A un día de celebrar el nacimiento de Jesús, la Iglesia conmemora a san Esteban, el primer mártir, mostrando que el Niño del pesebre es también quien llama a seguirlo hasta la entrega total. Su martirio refleja la mirada fija en el cielo, el perdón a sus verdugos y la promesa del auxilio del Espíritu Santo en la adversidad."
+  }
+}
+,
+    {
   "fecha": "2026-12-23",
   "liturgia": "Miércoles de la cuarta semana de Adviento (Feria Mayor de Adviento)",
   "primera_lectura": {
